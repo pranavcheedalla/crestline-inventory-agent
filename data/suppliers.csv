@@ -1,0 +1,9 @@
+sku,supplier_name,supplier_email,lead_time_days,min_order_qty,unit_price,status
+SKU-001,Alpine Footwear Co,orders@alpinefootwear.com,14,24,52.00,active
+SKU-002,Merino Direct,supply@merinodirect.com,7,12,33.60,active
+SKU-003,TrailTech Equipment,po@trailtech.com,10,12,30.40,active
+SKU-004,Summit Outerwear,orders@summitouterwear.com,21,6,71.20,active
+SKU-005,ComfortGear Inc,orders@comfortgear.com,5,36,11.20,active
+SKU-006,HydroGear Supply,po@hydrogear.com,12,6,44.00,active
+SKU-007,Peak Tents Ltd,,,,0.00,discontinued
+SKU-008,SleepWell Gear,orders@sleepwellgear.com,10,6,76.00,active

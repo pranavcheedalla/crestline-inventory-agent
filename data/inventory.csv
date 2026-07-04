@@ -1,0 +1,9 @@
+sku,product_name,category,current_stock,reorder_point,unit_cost
+SKU-001,Trail Running Shoes M10,Footwear,8,25,65.00
+SKU-002,Merino Wool Base Layer,Apparel,3,15,42.00
+SKU-003,Trekking Poles Pair,Gear,45,20,38.00
+SKU-004,Waterproof Jacket M,Outerwear,12,30,89.00
+SKU-005,Compression Socks 3-Pack,Accessories,2,20,14.00
+SKU-006,Hydration Pack 2L,Gear,0,10,55.00
+SKU-007,Summit Tent 2-Person,Camping,18,8,180.00
+SKU-008,Lightweight Sleeping Bag,Camping,6,12,95.00
